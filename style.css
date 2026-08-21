@@ -1,0 +1,88 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@100..900&display=swap');
+body{
+    font-family: "Roboto", sans-serif;
+    background-color: rgb(238,238,238);
+}
+header{
+    height:5rem;
+}
+.titlebar{
+    height:50%;
+    display: flex;
+    align-items: center;
+    gap:0.2rem
+
+}
+.title-img{
+    /* 2.5 -> 60% */
+    height:60%;
+    margin-left: 1rem;
+
+}
+.title{
+    font-size: 1rem;
+}
+.menu-bar{
+    height:50%;
+    display: flex;
+    gap:1rem;
+    margin-left: 1rem;
+    align-items: center;
+}
+main{
+    background-color: black;
+    height: calc(100vh - 8rem);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.menu{
+    position:relative;
+}
+.menu:hover{
+    background-color: lightblue;
+}
+.menu-items{
+    background-color: rgb(238,238,238);
+    position: absolute;
+    top:1px;
+    width:6rem;
+    display: none;
+}
+.menu-items li:hover {
+    background-color: rgba(0, 0, 0, 0.1);
+}
+.menu:hover .menu-items{
+    display:block;
+}
+li{
+    padding:0.25rem;
+}
+.videoInput{
+    display: none;
+}
+.video {
+    height: 100%;
+    
+}
+.toast{
+    color: white;
+    font-size: 2rem;
+    position: fixed;
+    top:99px;
+    right:47px;
+    display: none;
+}
+footer{
+    height: 3rem;
+    background-color:gray;
+}
+.footer-content{
+    margin-left:0.6rem;
+    display: flex;
+    gap:0.5rem;
+}
+.playpause{
+    display: flex;
+    gap:0.2rem;
+}
